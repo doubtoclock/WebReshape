@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chat App — WebReshape</title>
+    <link rel="stylesheet" href=style.css/>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <h2>Chats</h2>
+          <button id="newChatBtn" title="New chat">+</button>
+        </div>
+        <ul id="chatList" class="chat-list"></ul>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <div class="chat-info">
+            <div id="chatAvatar" class="avatar"></div>
+            <div>
+              <div id="chatTitle" class="chat-title">Select a chatt</div>
+              <div id="chatSub" class="chat-sub">Tap a conversation to start</div>
+            </div>
+          </div>
+        </header>
+
+        <section id="messages" class="messages"></section>
+        <ul id="chatList" style="display:none"></ul>
+        <div id="typingIndicator" class="typing-indicator" aria-live="polite"></div>
+        <div class="ghost-overlay" aria-hidden="true"></div>
+
+        <footer class="composer">
+          <input id="messegeInput" type="text" placeholder="Type a message..." autocomplete="off" />
+          <button id="sndBtn">Send</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+ </html>
